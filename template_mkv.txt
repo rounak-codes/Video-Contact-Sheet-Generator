@@ -1,0 +1,7 @@
+{{filename.rsplit('.', 1)[0] + '.mkv'}}
+Size: {{size}} 
+Duration: {{duration}} 
+Resolution: {{sample_width}}x{{sample_height}}
+
+Video: {{video_codec}} {{(video_bit_rate/1000)|int}} kbps {{frame_rate}} fps
+Audio: {{audio_codec}} {{(audio_bit_rate/1000)|int}} kbps
