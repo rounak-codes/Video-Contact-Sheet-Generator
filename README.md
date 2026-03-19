@@ -1,6 +1,6 @@
 # 🎬 VCSI Batch Preview Generator
 
-A **fully automated video contact sheet generator** for Windows using **FFmpeg + VCSI**.
+A **fully automated video contact sheet generator** for Windows using **[FFmpeg](https://www.ffmpeg.org) + [VCSI](https://github.com/amietn/vcsi)**.
 
 This tool:
 
